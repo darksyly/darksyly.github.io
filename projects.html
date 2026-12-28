@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Selected films, animation and 3D projects by Noah Keim.">
+    <meta name="theme-color" content="#34371f">
+    <title>Projects — Noah Keim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="MRR art — homepage">
+        <svg class="brand-mark" viewBox="0 0 74 64" aria-hidden="true">
+          <path d="M3 61V37C3 18 18 3 37 3h34v11H37c-13 0-23 10-23 23v24H3Z"/>
+          <path d="M25 61V39c0-7 5-12 12-12h34v11H39c-2 0-3 1-3 3v20H25Z"/>
+        </svg>
+        <span class="brand-type"><span>MRR</span><strong>art</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-pill is-current" href="projects.html" aria-current="page">Projects</a>
+        <a class="nav-pill" href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="projects-page">
+      <section class="projects-intro section-pad">
+        <p class="eyebrow">A selection of things made with care</p>
+        <h1>PROJECTS<span class="heading-dot">.</span></h1>
+        <div class="projects-intro-bottom"><span>ANIMATION · CGI · WORLDBUILDING</span><span>2026 — SELECTED WORK</span></div>
+      </section>
+      <section class="work-section section-pad projects-list" aria-label="Selected projects">
+        <div class="project-grid" data-project-grid></div>
+      </section>
+      <section class="projects-outro section-pad">
+        <p>Something in the works?</p>
+        <a class="text-link" href="index.html#contact">Let’s talk <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="index.html">MRR<span>art</span></a>
+      <p class="legal-line">Noah Keim · Urstein Süd 3–5, 5412 Puch, Salzburg · <a href="mailto:noahkeim06@gmail.com">noahkeim06@gmail.com</a> · <a href="tel:+393319949401">+39 331 994 9401</a></p>
+      <div class="footer-bottom"><span>Presentation of original creative content</span><span>© Noah Keim 2026</span></div>
+    </footer>
+
+    <dialog class="project-dialog" data-project-dialog aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" data-dialog-close aria-label="Close project details">×</button>
+      <div class="dialog-layout">
+        <div class="dialog-media" data-dialog-media></div>
+        <div class="dialog-copy">
+          <p class="eyebrow" data-dialog-number></p>
+          <h2 id="dialog-title" data-dialog-title></h2>
+          <p class="dialog-role" data-dialog-role></p>
+          <p class="dialog-description" data-dialog-description></p>
+          <a class="text-link dialog-credit" data-dialog-credit target="_blank" rel="noreferrer"></a>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
